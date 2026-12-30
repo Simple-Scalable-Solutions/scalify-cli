@@ -74,7 +74,7 @@ func checkLatestVersion(ctx context.Context) string {
 	ctx, cancel := context.WithTimeout(ctx, 3*time.Second)
 	defer cancel()
 	req, err := http.NewRequestWithContext(ctx, "GET",
-		"https://api.github.com/repos/Simple-Scalable-Solutions/scalify-cli/releases/latest", nil)
+		"https://api.github.com/repos/Simple-Scalable-Solutions/scalify-tech-cli/releases/latest", nil)
 	if err != nil {
 		return ""
 	}
@@ -312,8 +312,8 @@ func newDoctorCmd(flags *rootFlags) *cobra.Command {
 			// Print update notice if a newer release is available
 			if latest, ok := report["update_available"].(string); ok {
 				fmt.Fprintf(w, "  %s Update available: %s\n", yellow("WARN"), latest)
-				fmt.Fprintf(w, "    CLI:   curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.sh | bash\n")
-				fmt.Fprintf(w, "    Skill: curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.sh | bash\n")
+				fmt.Fprintf(w, "    CLI:   curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.sh | bash\n")
+				fmt.Fprintf(w, "    Skill: curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.sh | bash\n")
 			}
 			// Print auth setup hints (indented under Auth line)
 			if hint, ok := report["auth_hint"]; ok {

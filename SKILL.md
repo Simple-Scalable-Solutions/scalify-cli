@@ -20,7 +20,7 @@ This skill drives the `scalify-cli` binary. **You must verify the CLI is install
 
 1. Install via the one-liner installer:
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.sh | bash
    ```
 2. Verify: `scalify-cli --version`
 

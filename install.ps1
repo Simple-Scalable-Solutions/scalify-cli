@@ -7,11 +7,11 @@
     %LOCALAPPDATA%\Programs\scalify-cli, then adds that directory to the
     current user's PATH if it is not already present.
 .EXAMPLE
-    irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.ps1 | iex
+    irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.ps1 | iex
 #>
 $ErrorActionPreference = "Stop"
 
-$Repo       = "Simple-Scalable-Solutions/scalify-cli"
+$Repo       = "Simple-Scalable-Solutions/scalify-tech-cli"
 $Binary     = "scalify-cli"
 $InstallDir = if ($env:INSTALL_DIR) { $env:INSTALL_DIR } else { "$env:LOCALAPPDATA\Programs\scalify-cli" }
 
