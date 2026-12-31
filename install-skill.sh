@@ -2,7 +2,7 @@
 set -euo pipefail
 
 SKILL_DIR="$HOME/.claude/skills/scalify-cli"
-SKILL_URL="https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/skills/scalify-cli/SKILL.md"
+SKILL_URL="https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/skills/scalify-cli/SKILL.md"
 
 echo "Installing Scalify CLI skill for Claude Code..."
 

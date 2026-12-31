@@ -9,13 +9,13 @@ opportunities, invoices, and more — directly from your terminal or AI agent.
 
 **macOS / Linux**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.sh | bash
 ```
 Installs to `/usr/local/bin`. Open a new shell (or run `hash -r`) after install.
 
 **Windows** (PowerShell)
 ```powershell
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.ps1 | iex
 ```
 Installs to `%LOCALAPPDATA%\Programs\scalify-cli` and adds it to your user PATH. Restart your terminal after install.
 
@@ -30,12 +30,12 @@ Install the companion skill so Claude Code understands how to use the CLI on you
 
 **macOS / Linux**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.sh | bash
 ```
 
 **Windows** (PowerShell)
 ```powershell
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.ps1 | iex
 ```
 
 Then restart Claude Code (or start a new session). The skill teaches Claude to use `scalify-cli`
@@ -525,12 +525,12 @@ Install the skill so Claude understands `scalify-cli` commands and can use them 
 
 **macOS / Linux**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.sh | bash
 ```
 
 **Windows** (PowerShell)
 ```powershell
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.ps1 | iex
 ```
 
 Restart Claude Code after install. The skill covers auth setup, location switching, all resource
@@ -551,7 +551,7 @@ tools, so it costs a few hundred tokens of context instead of one tool per endpo
 It also has the CLI's utility tools (`location_*`, `sync`, `search`, `sql` and others).
 
 `install.sh` installs only the CLI. Get `scalify-pp-mcp` from the
-[latest release](https://github.com/Simple-Scalable-Solutions/scalify-cli/releases/latest): it's in the same
+[latest release](https://github.com/Simple-Scalable-Solutions/scalify-tech-cli/releases/latest): it's in the same
 archive as `scalify-cli` for your platform. Put it on your PATH, then register it in Claude Code:
 
 ```bash
@@ -595,22 +595,22 @@ Config file: `~/.config/scalify-pp-cli/config.toml`
 
 macOS / Linux:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.sh | bash
 ```
 Windows (PowerShell):
 ```powershell
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.ps1 | iex
 ```
 
 **Upgrade the Claude Code skill:**
 
 macOS / Linux:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.sh | bash
 ```
 Windows (PowerShell):
 ```powershell
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.ps1 | iex
 ```
 
 Then start a new Claude Code session for the skill update to take effect.

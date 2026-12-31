@@ -32,12 +32,12 @@ If not found, install it:
 
 macOS / Linux:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.sh | bash
 ```
 
 Windows (PowerShell):
 ```powershell
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.ps1 | iex
 ```
 
 This installs the latest release binary to `/usr/local/bin/scalify-cli`. After install, open a new
@@ -60,17 +60,17 @@ If the output contains `update_available`, a newer version is available. Warn th
 macOS / Linux:
 ```bash
 # Upgrade CLI binary
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.sh | bash
 # Upgrade skill
-curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.sh | bash
 ```
 
 Windows (PowerShell):
 ```powershell
 # Upgrade CLI binary
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install.ps1 | iex
 # Upgrade skill
-irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-cli/main/install-skill.ps1 | iex
+irm https://raw.githubusercontent.com/Simple-Scalable-Solutions/scalify-tech-cli/main/install-skill.ps1 | iex
 ```
 
 After upgrading the skill, start a new Claude Code session for the changes to take effect.
